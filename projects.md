@@ -6,16 +6,23 @@ permalink: /projects/
 
 ## 🚀 My Projects
 
-### 🤖 Coinmate DCA Bot
+### 🤖 Coinmate Smart DCA Bot (Web Dashboard v2.0)
 
-A Python-based automation tool that executes a Dollar Cost Averaging (DCA) strategy on the Czech crypto exchange Coinmate.
+**Overview:** A modern and secure tool for **automated Smart DCA (Dollar Cost Averaging) investment** strategy deployment on the Czech cryptocurrency exchange, Coinmate.
 
-* **Problem:** Manual DCA is tedious and prone to emotional errors.
-* **Solution:** A script that periodically buys a fixed amount of Bitcoin (or other assets) regardless of the price.
-* **Key Features:**
-    * Secure API key management via environment variables.
-    * Configurable buying parameters (amount, pair).
-    * Error handling and logging.
+**The Problem:** Manual DCA is prone to emotional trading and sub-optimal execution. The goal is to consistently lower the average purchase price.
+
+**The Solution:** A fully automated system that dynamically calculates a 3-day price average for each planned purchase and places a limit order with a **built-in discount (Dip)**. If the price does not drop sufficiently, the bot ensures the purchase is completed in the next cycle (fallout mechanism).
+
+### Key Features:
+
+* **🖥️ Web Dashboard:** An easy-to-use, intuitive web interface for managing API keys, defining multiple strategies, and real-time portfolio monitoring.
+* **🧠 Smart DCA Strategy:** Avoids immediate market execution (Market Buy) by waiting for a price drop, thereby **maximizing savings** over time.
+* **🐳 Fully Dockerized:** Simple deployment on any host (NAS, Raspberry Pi, VPS) using a single `docker compose up` command.
+* **📈 Portfolio Tracking:** Clear statistics on total invested capital and the accumulated savings achieved through the smart trading strategy.
+* **🛡️ Secure API Handling:** API keys are stored securely locally on your server and are never transmitted elsewhere.
+
+**Status:** Stable (Production Ready), currently deployed on Arch Linux NAS.
 
 **Tech Stack:**
 <p align="left">
