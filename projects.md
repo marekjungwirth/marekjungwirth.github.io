@@ -22,7 +22,7 @@ permalink: /projects/
 * **📈 Portfolio Tracking:** Clear statistics on total invested capital and the accumulated savings achieved through the smart trading strategy.
 * **🛡️ Secure API Handling:** API keys are stored securely locally on your server and are never transmitted elsewhere.
 
-**Status:** Stable (Production Ready), currently deployed on Arch Linux NAS.
+**Status:** Stable (Production Ready)
 
 **Tech Stack:**
 <p align="left">
