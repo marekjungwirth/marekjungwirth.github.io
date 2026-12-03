@@ -31,3 +31,11 @@ exclude:
   - README.md
   - Containerfile
   - LICENSE.txt
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+  - .bundle/
+  - .sass-cache/
+  - .jekyll-cache/
+  - .dockerignore
