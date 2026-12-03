@@ -25,3 +25,9 @@ permalink: /:categories/:title/
 # --- Theme Options ---
 # Můžeš si pohrát se stylem, pokud chceš. "hacker" je klasika.
 style: dark # Možnosti: dark (default), light, hacker, nord
+
+# --- Soubory, které nejsou součástí webu ---
+exclude:
+  - README.md
+  - Containerfile
+  - LICENSE.txt
